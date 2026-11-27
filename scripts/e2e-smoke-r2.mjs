@@ -117,7 +117,26 @@ assert.equal(new URL(page.url()).pathname, "/portfolio");
 assert.equal(new URL(page.url()).searchParams.get("source"), null);
 console.log("legacy source links redirect");
 
-// 8. Mobile read-only layout.
+// 8. Judge guide locks page navigation until closed.
+await goto("/demo/real");
+await page.getByRole("button", { name: "评委指引", exact: true }).click();
+const guide = page.getByRole("dialog", { name: "评委指引" });
+await guide.waitFor();
+const lockedRow = page.locator(".rail-row").filter({ hasText: "019172" }).first();
+const lockedBox = await lockedRow.boundingBox();
+assert.ok(lockedBox, "fund row not visible while judge guide is open");
+await page.mouse.click(lockedBox.x + lockedBox.width / 2, lockedBox.y + lockedBox.height / 2);
+await page.waitForTimeout(500);
+assert.equal(new URL(page.url()).pathname, "/demo/real", "judge guide did not lock navigation");
+await guide.getByRole("button", { name: "下一步" }).click();
+assert.ok((await guide.innerText()).includes("2 / 5"), "judge guide next step failed while locked");
+await guide.getByRole("button", { name: "关闭评委指引" }).click();
+await guide.waitFor({ state: "hidden" });
+await page.locator(".rail-row").filter({ hasText: "019172" }).first().click();
+await page.waitForURL(/\/demo\/real\/funds\/019172/, { timeout: 15000 });
+console.log("judge guide locks navigation until closed");
+
+// 9. Mobile read-only layout.
 const mobile = await browser.newContext({ viewport: { width: 390, height: 844 } });
 const mobilePage = await mobile.newPage();
 await mobilePage.goto(`${base}/portfolio`, { waitUntil: "networkidle" });
@@ -129,7 +148,7 @@ assert.equal(await mobilePage.getByRole("button", { name: "编辑布局" }).coun
 await mobile.close();
 console.log("mobile is read-only single column");
 
-// 9. Real backup upload/download must preserve the restored layout, not mounted state.
+// 10. Real backup upload/download must preserve the restored layout, not mounted state.
 async function waitForStoredLayout(target, count, locked) {
   // Keep the predicate synchronous: this Playwright build treats Promise results as truthy.
   const state = await target.evaluateHandle(() => ({ matches: false, pending: false }));

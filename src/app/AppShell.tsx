@@ -92,6 +92,12 @@ export function AppShell() {
     setGuideOpen(false);
     markJudgeGuideSeen();
   }
+
+  useEffect(() => {
+    if (!guideOpen) return;
+    setGuideOpen(false);
+    markJudgeGuideSeen();
+  }, [location.pathname, location.search]);
   const onDiscipline = location.pathname === "/" ||
     location.pathname === "/demo/real" || location.pathname === "/demo/sim";
   const onDashboard = location.pathname === "/dashboard" ||
@@ -156,7 +162,7 @@ export function AppShell() {
 
   return (
     <div className="min-h-dvh bg-paper text-ink">
-      <div className="flex min-h-dvh">
+      <div className="flex min-h-dvh" inert={guideOpen}>
         <aside className="hidden w-[248px] shrink-0 border-r border-[color:var(--site-border)] bg-[color:var(--site-surface)] lg:block">
           <div className="sticky top-0 h-dvh">
             <FundRail />

@@ -20,7 +20,7 @@ const STEPS: Step[] = [
   },
   {
     title: "真实 / 模拟演示",
-    body: "右上切换「真实 / 模拟」：真实数据已脱敏，模拟数据是 46 个月的合成故事；两者都是只读快照。",
+    body: "右上角是「真实 / 模拟」切换入口：真实数据已脱敏，模拟数据是 46 个月的合成故事；两者都是只读快照。",
     target: '[data-guide="demo-switch"]',
     placement: "bottom",
   },
@@ -32,7 +32,7 @@ const STEPS: Step[] = [
   },
   {
     title: "基金页",
-    body: "点左侧任意基金：XIRR、成本与净值、回撤、现金流、费用与分红。平台切片按份额分摊，无持仓自动隐藏。",
+    body: "左侧基金栏：每只基金都有 XIRR、成本与净值、回撤、现金流、费用与分红；平台切片按份额分摊，无持仓自动隐藏。",
     target: ".rail-row",
     placement: "right",
   },
@@ -71,6 +71,10 @@ export function JudgeGuide({ open, onClose }: { open: boolean; onClose: () => vo
 
   useEffect(() => {
     if (open) setStep(0);
+  }, [open]);
+
+  useEffect(() => {
+    if (open) cardRef.current?.focus();
   }, [open]);
 
   useEffect(() => {
@@ -144,6 +148,7 @@ export function JudgeGuide({ open, onClose }: { open: boolean; onClose: () => vo
 
   return (
     <div className="fixed inset-0 z-[70] pointer-events-none" aria-live="polite">
+      <div className="pointer-events-auto absolute inset-0 bg-[color:var(--site-fg)]/5" aria-hidden="true" />
       {layout ? (
         <svg className="absolute inset-0 size-full" aria-hidden="true">
           <line
@@ -162,8 +167,10 @@ export function JudgeGuide({ open, onClose }: { open: boolean; onClose: () => vo
       <div
         ref={cardRef}
         role="dialog"
+        aria-modal="true"
         aria-label="评委指引"
-        className="pointer-events-auto fixed w-[344px] max-w-[calc(100vw-32px)] rounded-2xl border border-[color:var(--site-border)] bg-[color:var(--site-surface)] p-4 shadow-[0_18px_48px_rgba(15,23,42,0.16)]"
+        tabIndex={-1}
+        className="pointer-events-auto fixed w-[344px] max-w-[calc(100vw-32px)] rounded-2xl border border-[color:var(--site-border)] bg-[color:var(--site-surface)] p-4 shadow-[0_18px_48px_rgba(15,23,42,0.16)] outline-none"
         style={{ left: layout?.left ?? 16, top: layout?.top ?? 16 }}
       >
         <div className="mb-2 flex items-center gap-2">
