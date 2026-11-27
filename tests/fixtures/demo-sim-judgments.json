@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-10-30",
+  "months": { "start": "2023-01", "end": "2026-10" },
+  "funds": {
+    "SYN-NDX": {
+      "defaultStatus": "executed",
+      "overrides": {
+        "2024-01": "skipped",
+        "2026-08": "made-up",
+        "2026-09": "skipped"
+      },
+      "segments": [
+        { "startDate": "2023-01-01", "endDate": "2025-05-31", "anchorDay": 5, "referenceAmount": 400 },
+        { "startDate": "2025-06-01", "endDate": null, "anchorDay": 20, "referenceAmount": 600 }
+      ],
+      "longestStreak": 16,
+      "currentStreak": 1
+    },
+    "SYN-A500": {
+      "defaultStatus": "executed",
+      "overrides": {},
+      "segments": [
+        { "startDate": "2023-01-01", "endDate": null, "anchorDay": 10, "referenceAmount": 300 }
+      ],
+      "longestStreak": 46,
+      "currentStreak": 46
+    },
+    "DEMO-BOND": {
+      "defaultStatus": "executed",
+      "overrides": {},
+      "segments": [
+        { "startDate": "2023-01-01", "endDate": null, "anchorDay": 15, "referenceAmount": 200 }
+      ],
+      "longestStreak": 46,
+      "currentStreak": 46
+    }
+  }
+}

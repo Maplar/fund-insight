@@ -1,0 +1,273 @@
+{
+  "pages": [
+    {
+      "items": [
+        {
+          "x": 239,
+          "y": 95,
+          "str": "摩根基金管理（中国）有限公司"
+        },
+        {
+          "x": 250,
+          "y": 723,
+          "str": "客户持有基金资产证明"
+        },
+        {
+          "x": 258,
+          "y": 706,
+          "str": "Account Statement"
+        },
+        {
+          "x": 36,
+          "y": 587,
+          "str": "账户明细 Account Holding Details"
+        },
+        {
+          "x": 56,
+          "y": 557,
+          "str": "基金名称"
+        },
+        {
+          "x": 132,
+          "y": 557,
+          "str": "基金代码"
+        },
+        {
+          "x": 266,
+          "y": 557,
+          "str": "Units Holding as"
+        },
+        {
+          "x": 369,
+          "y": 557,
+          "str": "币种"
+        },
+        {
+          "x": 419,
+          "y": 557,
+          "str": "期末基金份额净值"
+        },
+        {
+          "x": 513,
+          "y": 557,
+          "str": "参考市值"
+        },
+        {
+          "x": 52,
+          "y": 547,
+          "str": "Fund Name"
+        },
+        {
+          "x": 130,
+          "y": 547,
+          "str": "Fund Code"
+        },
+        {
+          "x": 266,
+          "y": 547,
+          "str": "of the Statement"
+        },
+        {
+          "x": 360,
+          "y": 547,
+          "str": "Currency"
+        },
+        {
+          "x": 428,
+          "y": 547,
+          "str": "NAV Per Unit"
+        },
+        {
+          "x": 504,
+          "y": 547,
+          "str": "Market Value"
+        },
+        {
+          "x": 208,
+          "y": 562,
+          "str": "交易渠道"
+        },
+        {
+          "x": 201,
+          "y": 552,
+          "str": "Transaction"
+        },
+        {
+          "x": 210,
+          "y": 542,
+          "str": "Channel"
+        },
+        {
+          "x": 275,
+          "y": 567,
+          "str": "期末客户所持"
+        },
+        {
+          "x": 293,
+          "y": 537,
+          "str": "Date"
+        },
+        {
+          "x": 49,
+          "y": 525,
+          "str": "摩根中证A50"
+        },
+        {
+          "x": 54,
+          "y": 513,
+          "str": "0ETF联接A"
+        },
+        {
+          "x": 137,
+          "y": 519,
+          "str": "022436"
+        },
+        {
+          "x": 208,
+          "y": 519,
+          "str": "招商银行"
+        },
+        {
+          "x": 289,
+          "y": 519,
+          "str": "108.39"
+        },
+        {
+          "x": 365,
+          "y": 519,
+          "str": "人民币"
+        },
+        {
+          "x": 441,
+          "y": 519,
+          "str": "0.9898"
+        },
+        {
+          "x": 517,
+          "y": 519,
+          "str": "107.28"
+        },
+        {
+          "x": 45,
+          "y": 501,
+          "str": "摩根纳斯达克1"
+        },
+        {
+          "x": 54,
+          "y": 489,
+          "str": "00人民币A"
+        },
+        {
+          "x": 137,
+          "y": 495,
+          "str": "019172"
+        },
+        {
+          "x": 208,
+          "y": 495,
+          "str": "招商银行"
+        },
+        {
+          "x": 289,
+          "y": 495,
+          "str": "736.17"
+        },
+        {
+          "x": 365,
+          "y": 495,
+          "str": "人民币"
+        },
+        {
+          "x": 441,
+          "y": 495,
+          "str": "1.5725"
+        },
+        {
+          "x": 513,
+          "y": 495,
+          "str": "1,157.63"
+        },
+        {
+          "x": 469,
+          "y": 463,
+          "str": "打印日期 2026-11-21"
+        },
+        {
+          "x": 36,
+          "y": 430,
+          "str": "注意事项 Notes:"
+        },
+        {
+          "x": 36,
+          "y": 410,
+          "str": "1.本证明出具日基金份额净值仅供参考，敬请注意基金份额净值将随证券市场波动而变化。"
+        },
+        {
+          "x": 36,
+          "y": 390,
+          "str": "The NAV Per Unit of the previous trading day of the Statement Date is for reference only,please note that the NAV Per"
+        },
+        {
+          "x": 36,
+          "y": 380,
+          "str": "Unit will be varied in relation to the securities marketfluctuation."
+        },
+        {
+          "x": 36,
+          "y": 360,
+          "str": "2.本“客户持有基金资产证明”仅证明上述客户截止我司出具此证明之当日持有我司基金份额的状况，除此之外无其他任何效力，不能"
+        },
+        {
+          "x": 36,
+          "y": 340,
+          "str": "流通转让，不能作为赎回上述基金份额的凭证，不能用于质押或任何其他形式的担保。"
+        },
+        {
+          "x": 36,
+          "y": 320,
+          "str": "This Statement of Account is only for reference of the fund unit holding as of the Statement Date of the investor, and"
+        },
+        {
+          "x": 36,
+          "y": 310,
+          "str": "no other reference or implication is considered as valid. This Statement of Account is non-negotiable, against which"
+        },
+        {
+          "x": 36,
+          "y": 300,
+          "str": "the above-mentioned fund units can not be redeemed and can not be used for pledge or any other kind of security."
+        },
+        {
+          "x": 36,
+          "y": 280,
+          "str": "3.本证明根据客户请求而提供，仅供客户本人使用，如任何第三方依赖该证明作出任何决定或判断，概与本公司无涉。"
+        },
+        {
+          "x": 36,
+          "y": 260,
+          "str": "This Statement of Account is issued according to the request of the investor and shall be used by the investor only."
+        },
+        {
+          "x": 36,
+          "y": 250,
+          "str": "We will not be held responsible or liable for any decision or judgment made by any third party according to this"
+        },
+        {
+          "x": 36,
+          "y": 241,
+          "str": "Statement of Account."
+        },
+        {
+          "x": 36,
+          "y": 622,
+          "str": "账单期末日期 / Statement Date:"
+        },
+        {
+          "x": 270,
+          "y": 622,
+          "str": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}
